@@ -1,0 +1,1 @@
+In this project, I will log my preparation for an interview at Paymentus for a Software Engineer position. This repository will include my study notes, coding practice, and any relevant resources I find helpful during my preparation journey.
